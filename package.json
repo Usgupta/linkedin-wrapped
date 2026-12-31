@@ -1,0 +1,17 @@
+{
+  "name": "linkedin-wrapped",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Make a one-page LinkedIn year in review from a creator export and five true stories.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "demo": "node scripts/render.cjs examples/stats.json examples/report.json output/demo",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "pngjs": "7.0.0",
+    "read-excel-file": "9.3.35"
+  }
+}

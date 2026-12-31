@@ -1,0 +1,17 @@
+node_modules/
+output/
+private/
+.env*
+.DS_Store
+*.xlsx
+*.csv
+*.jpg
+*.jpeg
+*.png
+!examples/preview.png
+**/stats.json
+**/report.json
+!examples/stats.json
+!examples/report.json
+posts.json
+caption.txt

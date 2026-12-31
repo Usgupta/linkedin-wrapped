@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Wrapped"
+  short_description: "Turn LinkedIn analytics into a funny report card"
+  default_prompt: "Use $linkedin-wrapped to turn my LinkedIn export and highlights into a year-in-review report card."

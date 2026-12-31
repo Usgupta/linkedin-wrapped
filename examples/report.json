@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {"month":"JAN","subject":"Time management","evidence":["Bought a planner. Scheduled time","to catch up on my old planner."],"grade":"C-"},
+    {"month":"MAR","subject":"Public speaking","evidence":["Gave my first conference talk.","Thanked the microphone."],"grade":"B+"},
+    {"month":"JUN","subject":"Creative writing","evidence":["Published my first book. Mum","bought six copies at full price."],"grade":"A+"},
+    {"month":"SEP","subject":"Economics","evidence":["Spent $340 on coffee gear","to save $4 a day."],"grade":"D"},
+    {"month":"NOV","subject":"Personal branding","evidence":["My most popular post was a photo","of my cat sitting on the book."],"grade":"F"}
+  ],
+  "homework": "Promote the book.",
+  "punchline": "Ask the cat what her rates are.",
+  "caption": "I wrote a book this year. The cat sat on it and got more attention.\n\nSharing my 2026 report card while my publicist takes her third nap of the day."
+}
